@@ -96,20 +96,6 @@ Email: xrli-u@qq.com | xrli_plus@hust.edu.cn
 # 💡 Other papers
 
 <ol reversed>
-  <li id="arxiv26"> 
-    CoRAL: Confidence Ordered Learning for Binary Industrial Anomaly Classification
-    <br> <span style="color:#b02418; font-weight:bold;">Xurui Li</span>, ChenZhou Li, Tianyi Ma, Dayou Huang, Yu Zhou <br>
-    <i> arXiv. XXX. </i>
-    <br> <a href="https://arxiv.org/pdf/XXX">[Paper: TODO]</a> <a href="https://github.com/HUST-SLOW/XXX">[Code: TODO]</a> <img src="https://img.shields.io/github/stars/HUST-SLOW/XXX" alt="GitHub stars"> <br>
-  </li>
-
-  <li id="arxiv26"> 
-    Realign Prototypes and Mitigate Interference: Novel Class Discovery for Multi-Class Anomaly Classification
-    <br> <span style="color:#b02418; font-weight:bold;">Xurui Li</span>, ChenZhou Li, Dayou Huang, Tianyi Ma, Yu Zhou <br>
-    <i> arXiv. XXX. </i>
-    <br> <a href="https://arxiv.org/pdf/XXX">[Paper: TODO]</a> <a href="https://github.com/HUST-SLOW/XXX">[Code: TODO]</a> <img src="https://img.shields.io/github/stars/HUST-SLOW/XXX" alt="GitHub stars"> <br>
-  </li>
-
   <li id="arxiv25"> 
     AnoRefiner: Anomaly-Aware Group-Wise Refinement for Zero-Shot Industrial Anomaly Detection
     <br> Dayou Huang, Feng Xue, <span style="color:#b02418; font-weight:bold;">Xurui Li</span>, Yu Zhou <br>
